@@ -1,0 +1,11 @@
+# Copy this file to local.properties and fill in your actual values
+# local.properties is already in .gitignore and won't be committed
+
+# Mapbox Access Token
+# Get your token from https://account.mapbox.com/access-tokens/
+mapbox.token=YOUR_MAPBOX_TOKEN_HERE
+
+# Barentswatch API Credentials
+# Get your credentials from https://www.barentswatch.no/
+barentswatch.clientId=YOUR_CLIENT_ID_HERE
+barentswatch.clientSecret=YOUR_CLIENT_SECRET_HERE

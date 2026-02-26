@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "kystklar.datastore";
+option java_outer_classname = "SettingsProto";
+
+// The schema for the Settings message.
+message Settings {
+  float wind_min = 1;
+  float wind_max = 2;
+  float precipitation_min = 3;
+  float precipitation_max = 4;
+  float wave_height_min = 5;
+  float wave_height_max = 6;
+  float ocean_current_min = 7;
+  float ocean_current_max = 8;
+}
